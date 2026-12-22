@@ -47,7 +47,7 @@ A missed Bad Credit costs the bank ~5x more than rejecting a Good Credit. At 0.5
 
 **Top Risk Features:** checking_status, credit_history, duration, credit_amount, savings
 
-## 🚀 How To Run
+## How To Run
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
