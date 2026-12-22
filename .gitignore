@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Data - Don't upload to GitHub ---
+*.csv
+*.xlsx
+*.xls
+*.parquet
+german_credit_data.csv
+creditcard.csv
+data/
+dataset/
+
+# --- Model - Keep this one, it's needed for your app ---
+# Only uncomment if your model is over 100MB and GitHub rejects it
+# best_credit_model.joblib
+# *.joblib
+# *.pkl
+
+# --- App Outputs ---
+credit_risk_predictions.csv
+results/
+outputs/
+*.log
+
+# --- Secrets - Never upload ---
+.env
+*.key
+*.pem
+secrets.toml
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
